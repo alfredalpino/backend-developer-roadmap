@@ -163,6 +163,32 @@ This vault structure and templates are free to use for personal learning purpose
 
 Feel free to fork this repository and customize it for your own learning journey. If you have improvements to the structure or templates, contributions are welcome!
 
+## 🚀 Pushing to GitHub
+
+This repository is ready to be pushed to GitHub. Follow these steps:
+
+### 1. Create a New Repository on GitHub
+1. Go to [GitHub](https://github.com) and sign in
+2. Click the "+" icon in the top right → "New repository"
+3. Name it (e.g., `backend-developer-roadmap` or `obsidian-backend-rm`)
+4. **Don't** initialize with README, .gitignore, or license (we already have these)
+5. Click "Create repository"
+
+### 2. Connect and Push
+```bash
+# Add the remote repository (replace with your GitHub username and repo name)
+git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+
+# Push to GitHub
+git push -u origin main
+```
+
+### 3. Alternative: Using GitHub CLI
+```bash
+# If you have GitHub CLI installed
+gh repo create --public --source=. --remote=origin --push
+```
+
 ---
 
 **Happy Learning! 🚀**
